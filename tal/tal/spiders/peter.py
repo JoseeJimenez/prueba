@@ -7,4 +7,4 @@ class PeterSpider(scrapy.Spider):
     start_urls = ["https://books.toscrape.com"]
     #Tal con pascuales
     def parse(self, response):
-        
+      #Error  
